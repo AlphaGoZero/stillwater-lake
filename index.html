@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stillwater Lake • Fishing</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='21'%3E🎣%3C/text%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-BH6PLV0_.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/geometry-Qc96aHnm.js">
+    <link rel="modulepreload" crossorigin href="./assets/render-B3t96V3i.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BN0s-_6L.css">
+  </head>
+  <body>
+    <canvas
+      id="lake"
+      aria-label="Stillwater Lake. Aim with your mouse, hold the left button and release to cast. Press Escape for controls."
+    ></canvas>
+    <main id="hud">
+      <header>
+        <div class="brand">
+          <svg
+            viewBox="0 0 64 58"
+            width="57"
+            height="54"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path
+              d="M4 39L26 7l13 20 7-10 14 22M16 22l7 1 4-5 6 3M31 37l8-10M5 44q8-4 17 0t18 0 18 0M13 51q7-3 15 0t19 0"
+            />
+            <circle cx="45" cy="8" r="4" fill="#ffd477" stroke="none" />
+          </svg>
+          <div>
+            <div class="caption">Stillwater Lake</div>
+            <h1 id="area">Reed Cove</h1>
+          </div>
+        </div>
+        <div id="compass">
+          <canvas id="tape" width="660" height="100"></canvas>
+        </div>
+        <nav>
+          <button id="wallet" aria-label="Wallet and tackle shop">
+            <span class="coin"></span><span id="cash">0</span>
+          </button>
+          <button id="bag" aria-label="Catch bag and equipment (B)">
+            <i data-lucide="backpack"></i><small id="count"></small>
+          </button>
+          <button id="guide" aria-label="Lake map and fish guide (M)">
+            <i data-lucide="map"></i>
+          </button>
+          <button id="pause" aria-label="Pause and settings (Escape)">
+            <i data-lucide="pause"></i>
+          </button>
+        </nav>
+      </header>
+      <div id="aim"></div>
+      <button id="radar" aria-label="Open lake map">
+        <canvas id="mini" width="340" height="340"></canvas>
+      </button>
+      <section id="actions"></section>
+      <div id="prompt">
+        <div id="fight" hidden>
+          <div class="duo">
+            <span>Fish stamina</span><span id="behavior"></span>
+          </div>
+          <div class="track"><div id="energy"></div></div>
+          <div class="duo">Line tension</div>
+        </div>
+        <div id="meter"><div id="fill"></div></div>
+        <div id="hint"></div>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="warning"></div>
+    </main>
+    <dialog id="panel"></dialog>
+    <input type="file" id="import" accept=".json,application/json" hidden />
+    <div id="load">Opening Stillwater Lake…</div>
+  </body>
+</html>
