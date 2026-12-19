@@ -2,15 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
     <title>Stillwater Lake • Fishing</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='21'%3E🎣%3C/text%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-BH6PLV0_.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/geometry-Qc96aHnm.js">
-    <link rel="modulepreload" crossorigin href="./assets/render-B3t96V3i.js">
+    <script type="module" crossorigin src="./assets/index-DSMaYPrJ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/geometry-BwAkzFOG.js">
+    <link rel="modulepreload" crossorigin href="./assets/render-DSpV1vu4.js">
     <link rel="stylesheet" crossorigin href="./assets/index-BN0s-_6L.css">
   </head>
   <body>
@@ -64,6 +67,46 @@
         <canvas id="mini" width="340" height="340"></canvas>
       </button>
       <section id="actions"></section>
+      <div id="touchControls" hidden>
+        <button id="cast" hidden>
+          <svg
+            viewBox="0 0 32 32"
+            width="30"
+            height="30"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="21" cy="5" r="3" />
+            <path d="M21 8v12a8 8 0 0 1-16 0v-6l5 5M21 10l4 1M21 13l4 1" />
+          </svg>
+          <span id="castLabel">Cast</span>
+        </button>
+        <div
+          id="stick"
+          hidden
+          role="group"
+          aria-label="Drag to steer and control boat speed"
+        >
+          <svg
+            viewBox="0 0 100 100"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="m43 15 7-6 7 6M43 85l7 6 7-6M15 43l-6 7 6 7M85 43l6 7-6 7"
+            />
+          </svg>
+          <div id="knob"></div>
+        </div>
+      </div>
       <div id="prompt">
         <div id="fight" hidden>
           <div class="duo">
